@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4 Sides To Mr. Bugz Bunny</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Different Eras Different Generations</h1>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="background.html">Background</a>
+            <a href="era.html">Era</a>
+        </nav>
+        <br>
+    </header>
+    <main>
+        <h2>Which Verison Do You Remember</h2>
+        <br>
+        <p> Now we know Bugs Bunny has been around for decades but just how long and how much has changed or stayed original? Well let's take a look and see. </p>
+        <br>
+        <section class="card" aria-labelledby="generation-title"></section>
+        <h2 id="generation-title">Which Decade</h2>
+        <form id="decade-search-form">
+            <label for="decade-search">Explore</label>
+            <input  type="text" id="decade-search" placeholder="Enter a show title" autocomplete="off">
+            <button type="submit">Look Here</button>
+        </form>
+        <p id="search-help"></p>
+        <p id="results-status" aria-live="polite"></p>
+        <ul id="decade-list">
+            <li>"The Bugs Bunny Show", Original Series, 1970s</li>
+            <li>"The Bugs Bunny/Road Runner Show", Coappearance, 1980s</li>
+            <li>"Bugs Bunny and Tweety Show", Anniversary Show, 1990s</li>
+            <li>"Merrie Melodies", Long-running syndicate, 2000s</li>
+        </ul>
+    </main>
+
+    <footer>
+        <p><a href="../home.html">Back to Home</a></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
