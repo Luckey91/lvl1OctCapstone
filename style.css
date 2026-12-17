@@ -1,3 +1,227 @@
 body {
     background: linear-gradient(to right, yellow, orange, lightgreen);
 }
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+
+    background: linear-gradient(to right,
+            yellow,
+            orange,
+            lightgreen);
+            text-align: center;
+}
+
+header {
+    text-align: center;
+    padding: 25px;
+    background-color: orange;
+}
+
+nav {
+    padding: 15px;
+}
+
+nav a {
+    margin: 15px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    padding: 20px;
+}
+
+.intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    background-color: #fff8dc;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.intro-text {
+    flex: 1;
+}
+
+.intro-img {
+    flex: 1;
+    text-align: center;
+}
+
+.intro-img img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 15px;
+}
+
+.personalities {
+    text-align: center;
+    margin-top: 30px;
+    background-color: #fff8dc;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.personality-box {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.personality-box p {
+    background-color: orange;
+    padding: 20px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+h2 {
+    text-decoration: underline;
+}
+
+h3 {
+        border: 3px solid darkgreen;
+            padding: 10px;
+            text-align: center;
+            border-radius: 10px;
+            background-color: lightyellow;
+}
+
+p {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+}
+img {
+    width: 400px;
+    height: 400px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    padding: 10px;
+    }
+
+footer {
+    text-align: center;
+    background-color: green;
+    color: white;
+    padding: 20px;
+}
+
+/* TIMELINE SEARCH SECTION */
+
+.timeline-search {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fff8dc;
+    border: 4px solid orange;
+    border-radius: 20px;
+    text-align: center;
+}
+
+/* SEARCH HEADING */
+
+.timeline-search h2 {
+    color: #d2691e;
+    text-decoration: underline;
+    margin-bottom: 15px;
+}
+
+/* SEARCH BOX */
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px auto;
+}
+
+.search-box input {
+    .search-box input {
+            width: 100%;
+            max-width: 600px;
+            padding: 18px;
+            border: 3px solid orange;
+            border-radius: 10px;
+            font-size: 18px;
+            box-sizing: border-box;
+        }
+}
+
+.search-box button {
+    padding: 12px 20px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#decade-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+    text-align: left;
+}
+
+#decade-list li {
+    background-color: #ffe0a3;
+    border-left: 6px solid orange;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 12px 0;
+    line-height: 1.5;
+    font-weight: bold;
+}
+
+/* SEARCH RESULTS */
+
+#results {
+    margin-top: 25px;
+    text-align: left;
+}
+
+#results p {
+    background-color: #ffe0a3;
+    border-left: 6px solid orange;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 12px 0;
+    line-height: 1.5;
+}
+
+@media screen and (max-width: 320px) {
+    .timeline-search {
+        padding: 12px;
+        margin: 15px auto;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box input,
+    .search-box button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+@media screen and (min-width: 1280px) {
+    .timeline-search {
+        max-width: 900px;
+    }
+}
