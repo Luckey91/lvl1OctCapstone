@@ -8,7 +8,7 @@ Put small achievable tasks in dependency order. These are proposed steps, not co
 
 | Order | Planned small result | What I will check before moving on |
 | --- | --- | --- |
-| 1 | Three-page content/structure and credits; shared paths | TODO |
+| 1 | Three-page content/structure and credits; shared paths | home.html/background.html/era.html |
 | 2 | Shared readable layout and navigation | TODO |
 | 3 | Three consistent records and pure normalized title search | TODO |
 | 4 | Safe reusable renderer, count, initial all-three display | TODO |

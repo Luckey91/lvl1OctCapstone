@@ -36,24 +36,26 @@ function renderDecades(results) {
 
 const form = document.getElementById("decade-search-form");
 const searchInput = document.getElementById("decade-search");
-const status = document.getElementById("results-status");
+const resultsStatus = document.getElementById("results-status");
 
-form.addEventListener("submit", function(event) {
+function handleSubmit(event) {
     event.preventDefault();
 
     const results = findTitleMatches(searchInput.value);
     renderDecades(results);
 
     if (results.length === 0) {
-        status.textContent = "No results found.";
+        resultsStatus.textContent = "No results found.";
     } else {
-        status.textContent = `${results.length} show(s) found.`;
+        resultsStatus.textContent = `${results.length} show(s) found.`;
     }
 
     searchInput.focus();
-});
+}
+
+form.addEventListener("submit", handleSubmit);
 
 // Display all shows when the page first loads.
 const initialResults = findTitleMatches("");
 renderDecades(initialResults);
-status.textContent = `${initialResults.length} shows found.`;
+resultsStatus.textContent = `${initialResults.length} shows found.`;
