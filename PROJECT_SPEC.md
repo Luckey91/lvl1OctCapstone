@@ -25,13 +25,13 @@ Plan at least one meaningful image for the completed site; no image download or 
 
 Use a one-line text layout for each rough wireframe, such as header/navigation → main sections → footer. No design tool, exported image, or extra essay is needed.
 
-- Home/profile rough wireframe: TODO
-- Story/world rough wireframe: TODO
-- Interactive rough wireframe (form, feedback, results): TODO
-- Shared navigation I will implement in Week 8: TODO
+- Home/profile rough wireframe: it was home.html after speaking with TA first html must always be index-header-nav-content
+- Story/world rough wireframe: background html-header-nav-content to include photos, credits, and descriptions
+- Interactive rough wireframe (form, feedback, results): era html- header- nav- content- form-search bar- array-results
+- Shared navigation I will implement in Week 8: anchor tag for nav home, background, era
 - Shared stylesheet/script paths: `css/style.css`, `js/script.js`.
-- Readability at 320/1280, semantic structure, labels, visible focus, polite feedback: TODO
-- Outside text/image/character sources and planned credits: TODO; also use [image planning](assets/images/README.md).
+- Readability at 320/1280, semantic structure, labels, visible focus, polite feedback: width for 320 and 1280 in body element in css polite feedback on era html page 
+- Outside text/image/character sources and planned credits: photos taken from same site pinetrest; also use [image planning](assets/images/README.md).
 
 ## Three fictional records — one consistent shape
 
@@ -39,22 +39,25 @@ Plan your own thematic values. Keep `title` and `topic` as strings and `minutes`
 
 | Record | title (string) | topic (string) | minutes (number) |
 | --- | --- | --- | --- |
-| 1 | TODO | TODO | TODO |
-| 2 | TODO | TODO | TODO |
-| 3 | TODO | TODO | TODO |
+| 1 | show ft bugs| type of show | year it debuted |
+| 2 | indepent show  | type/purpose | year |
+| 3 | show in the latest year | what kind of show | year |
 
-- Exact one-match query and expected title/count: TODO
-- Exact multiple-match query and expected titles/count: TODO
-- Exact no-match query and expected count: TODO
+- Exact one-match query and expected title/count: keyword "bugs" at least 2 rendered results
+- Exact multiple-match query and expected titles/count: show is keyword 3 is the count
+- Exact no-match query and expected count: 0 no results found
 
 ## One form — validation, search, and visible state
 
-Plan a **required fictional nickname** and an **optional title query** together. Put `novalidate` on the planned form so the browser does not stop submission before JavaScript trims/validates the nickname. The nickname remains a required application rule. Returning focus to an invalid input is recommended; a new focus feature is not an extra preparation criterion.
+Plan a **required fictional nickname** and an **optional title query** together. Put `novalidate` on the planned form so the browser does not stop submission before JavaScript trims/validates the nickname. The nickname remains a required application rule. Returning focus to an invalid input  is recommended; a new focus feature is not an extra preparation criterion.
 
 | Starting condition/action | Required future behavior | My planned wording/element/function names |
 | --- | --- | --- |
-| Initial page | All three records and count 3; no personalized greeting yet | TODO |
-| Empty or spaces-only nickname, even after a valid submission | Clear old personalized greeting, show helpful feedback, restore all three/count 3, and do not run query search | TODO |
+| Initial page | All three records and count 3; no personalized greeting yet | "The Bugs Bunny Show", Original Series, 1970s
+            "The Bugs Bunny/Road Runner Show", Coappearance, 1980s
+            "Bugs Bunny and Tweety Show", Anniversary Show, 1990s
+            "Merrie Melodies", Long-running syndicate, 2000s |
+| Empty or spaces-only nickname, even after a valid submission | Clear old personalized greeting, show helpful feedback, restore all three/count 3, and do not run query search |  |
 | Valid nickname with surrounding spaces | Use the trimmed nickname as safe literal greeting text; apply current query | TODO |
 | Valid nickname plus a matching query | Show only matching records and their count | TODO |
 | Valid nickname plus no-match query | Remove old rows, show zero count and useful recovery feedback | TODO |
